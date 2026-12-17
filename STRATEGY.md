@@ -6,4 +6,4 @@ Naming the recipient's team in the third slot makes the line feel addressed rath
 
 The final slot removes the adoption objection before it forms. Most cold pitches die on the fear of new tools, migrations, or extra work, so explicitly ruling out the dreaded cost lets curiosity survive long enough for the open.
 
-Four obvious slots keep the pattern reusable for any offer — software, services, or consulting — while the filled example proves it in one glance. Nothing needs explaining, and swapping in new numbers takes seconds.
+Four obvious slots keep the pattern reusable for any offer — software, services, or consulting — while the filled example proves it in one glance. Nothing needs explaining, and swapping in new numbers takes seconds. The whole entry also reads at phone-glance length, so the example itself demonstrates the brevity the formula promises.
